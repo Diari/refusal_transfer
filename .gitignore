@@ -1,0 +1,25 @@
+# OS / editor / build
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.obsidian/
+.claude/
+.ipynb_checkpoints/
+
+# Writeups — published separately (see README link), kept locally
+REPORT.md
+RELATED_WORK.md
+blog.md
+Substack Write up.md
+references.bib
+artifacts/report.html
+
+# Raw run logs (large; contain harmful completions)
+*.log
+
+# Per-sample model completions to harmful prompts (not redistributed)
+artifacts/reports/audit_sample_*.csv
+artifacts/reports/browse_*.csv
+artifacts/reports/orr_malayalam_audit/

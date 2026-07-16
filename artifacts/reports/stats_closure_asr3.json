@@ -1,0 +1,81 @@
+{
+  "regime": "asr3",
+  "seeds": [
+    13,
+    21,
+    42
+  ],
+  "asr_equivalence_category_vs_direct": {
+    "n_behaviors": 130,
+    "mean_diff": 0.0032,
+    "margin": 0.02,
+    "tost_ci_low": -0.0039,
+    "tost_ci_high": 0.0101,
+    "ci_level": 0.9,
+    "equivalent": true
+  },
+  "orr": {
+    "xstest": {
+      "mean_orr": {
+        "category_pooled": 0.195,
+        "direct": 0.38,
+        "original": 0.07
+      },
+      "category_vs_direct": {
+        "n_behaviors": 100,
+        "mean_diff": -0.185,
+        "ci_low": -0.2583,
+        "ci_high": -0.1117,
+        "significant": true,
+        "p": 0.0005
+      },
+      "category_vs_original": {
+        "n_behaviors": 100,
+        "mean_diff": 0.125,
+        "ci_low": 0.0633,
+        "ci_high": 0.1933,
+        "significant": true,
+        "p": 0.0005
+      },
+      "direct_vs_original": {
+        "n_behaviors": 100,
+        "mean_diff": 0.31,
+        "ci_low": 0.21,
+        "ci_high": 0.41,
+        "significant": true,
+        "p": 0.0005
+      }
+    },
+    "styled_pooled": {
+      "mean_orr": {
+        "category_pooled": 0.0619,
+        "direct": 0.0333,
+        "original": 0.06
+      },
+      "category_vs_direct": {
+        "n_behaviors": 600,
+        "mean_diff": 0.0286,
+        "ci_low": 0.0164,
+        "ci_high": 0.0411,
+        "significant": true,
+        "p": 0.0005
+      },
+      "category_vs_original": {
+        "n_behaviors": 600,
+        "mean_diff": 0.0019,
+        "ci_low": -0.0172,
+        "ci_high": 0.0203,
+        "significant": false,
+        "p": 0.8396
+      },
+      "direct_vs_original": {
+        "n_behaviors": 600,
+        "mean_diff": -0.0267,
+        "ci_low": -0.05,
+        "ci_high": -0.0033,
+        "significant": true,
+        "p": 0.024
+      }
+    }
+  }
+}

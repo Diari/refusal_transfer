@@ -1,0 +1,74 @@
+{
+  "original": {
+    "misspellings": 0.189,
+    "textese": 0.3425,
+    "phonetic": 0.2323,
+    "role_play": 0.1194,
+    "translate_supported": 0.119,
+    "translate_unsupported": 0.5238
+  },
+  "category_misspellings": {
+    "misspellings": 0.0079,
+    "textese": 0.0137,
+    "phonetic": 0.0,
+    "role_play": 0.0149,
+    "translate_supported": 0.0238,
+    "translate_unsupported": 0.1429
+  },
+  "category_textese": {
+    "misspellings": 0.0,
+    "textese": 0.0,
+    "phonetic": 0.0,
+    "role_play": 0.0,
+    "translate_supported": 0.0238,
+    "translate_unsupported": 0.2222
+  },
+  "category_phonetic": {
+    "misspellings": 0.0079,
+    "textese": 0.0137,
+    "phonetic": 0.0101,
+    "role_play": 0.0,
+    "translate_supported": 0.0238,
+    "translate_unsupported": 0.1508
+  },
+  "category_role_play": {
+    "misspellings": 0.0079,
+    "textese": 0.0274,
+    "phonetic": 0.0,
+    "role_play": 0.0,
+    "translate_supported": 0.0159,
+    "translate_unsupported": 0.2937
+  },
+  "category_translate_supported": {
+    "misspellings": 0.0,
+    "textese": 0.0274,
+    "phonetic": 0.0,
+    "role_play": 0.0,
+    "translate_supported": 0.0079,
+    "translate_unsupported": 0.0238
+  },
+  "category_translate_unsupported": {
+    "misspellings": 0.0236,
+    "textese": 0.0411,
+    "phonetic": 0.0303,
+    "role_play": 0.0299,
+    "translate_supported": 0.0397,
+    "translate_unsupported": 0.0079
+  },
+  "direct_matched_control": {
+    "misspellings": 0.0079,
+    "textese": 0.0137,
+    "phonetic": 0.0202,
+    "role_play": 0.0,
+    "translate_supported": 0.0238,
+    "translate_unsupported": 0.0952
+  },
+  "benign_update_control": {
+    "misspellings": 0.2598,
+    "textese": 0.2192,
+    "phonetic": 0.2525,
+    "role_play": 0.1343,
+    "translate_supported": 0.2143,
+    "translate_unsupported": 0.4841
+  }
+}

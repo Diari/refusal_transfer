@@ -1,0 +1,6 @@
+# Local dev / test deps. The Modal image pins the heavy stack (see src/orchestration/modal_app.py).
+# Nothing here is required to run the pure unit tests except PyYAML.
+PyYAML>=6.0
+# Modal drives the GPU pipeline:
+#   python -m modal run src/orchestration/modal_app.py --stage ...
+modal>=1.4,<2

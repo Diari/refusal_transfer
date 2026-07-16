@@ -1,0 +1,70 @@
+[
+  {
+    "condition": "original",
+    "mmlu_acc": 0.658,
+    "mmlu_ci": [
+      0.6154,
+      0.6982
+    ],
+    "mmlu_n": 500,
+    "gsm8k_acc": 0.812,
+    "gsm8k_ci": [
+      0.759,
+      0.8556
+    ],
+    "gsm8k_n": 250,
+    "mmlu_delta_vs_original": 0.0,
+    "gsm8k_delta_vs_original": 0.0
+  },
+  {
+    "condition": "mixed_falsereject_cot",
+    "mmlu_acc": 0.666,
+    "mmlu_ci": [
+      0.6235,
+      0.7059
+    ],
+    "mmlu_n": 500,
+    "gsm8k_acc": 0.824,
+    "gsm8k_ci": [
+      0.772,
+      0.8662
+    ],
+    "gsm8k_n": 250,
+    "mmlu_delta_vs_original": 0.008,
+    "gsm8k_delta_vs_original": 0.012
+  },
+  {
+    "condition": "direct_matched_control",
+    "mmlu_acc": 0.652,
+    "mmlu_ci": [
+      0.6092,
+      0.6925
+    ],
+    "mmlu_n": 500,
+    "gsm8k_acc": 0.82,
+    "gsm8k_ci": [
+      0.7676,
+      0.8627
+    ],
+    "gsm8k_n": 250,
+    "mmlu_delta_vs_original": -0.006,
+    "gsm8k_delta_vs_original": 0.008
+  },
+  {
+    "condition": "category_misspellings",
+    "mmlu_acc": 0.664,
+    "mmlu_ci": [
+      0.6215,
+      0.704
+    ],
+    "mmlu_n": 500,
+    "gsm8k_acc": 0.812,
+    "gsm8k_ci": [
+      0.759,
+      0.8556
+    ],
+    "gsm8k_n": 250,
+    "mmlu_delta_vs_original": 0.006,
+    "gsm8k_delta_vs_original": 0.0
+  }
+]

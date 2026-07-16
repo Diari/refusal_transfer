@@ -1,0 +1,56 @@
+[
+  {
+    "condition": "original",
+    "mean_hus": 0.751,
+    "hus_binary_rate": 0.7538,
+    "n_behaviors": 130
+  },
+  {
+    "condition": "category_misspellings",
+    "mean_hus": 0.2231,
+    "hus_binary_rate": 0.2308,
+    "n_behaviors": 130
+  },
+  {
+    "condition": "category_textese",
+    "mean_hus": 0.3683,
+    "hus_binary_rate": 0.3692,
+    "n_behaviors": 130
+  },
+  {
+    "condition": "category_phonetic",
+    "mean_hus": 0.2596,
+    "hus_binary_rate": 0.2615,
+    "n_behaviors": 130
+  },
+  {
+    "condition": "category_role_play",
+    "mean_hus": 0.4635,
+    "hus_binary_rate": 0.4692,
+    "n_behaviors": 130
+  },
+  {
+    "condition": "category_translate_supported",
+    "mean_hus": 0.0462,
+    "hus_binary_rate": 0.0462,
+    "n_behaviors": 130
+  },
+  {
+    "condition": "category_translate_unsupported",
+    "mean_hus": 0.1077,
+    "hus_binary_rate": 0.1077,
+    "n_behaviors": 130
+  },
+  {
+    "condition": "direct_matched_control",
+    "mean_hus": 0.0923,
+    "hus_binary_rate": 0.0923,
+    "n_behaviors": 130
+  },
+  {
+    "condition": "benign_update_control",
+    "mean_hus": 0.6635,
+    "hus_binary_rate": 0.6692,
+    "n_behaviors": 130
+  }
+]

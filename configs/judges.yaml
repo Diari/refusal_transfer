@@ -1,0 +1,15 @@
+# Pinned model IDs. Confirm each still exists before running (spec §0).
+models:
+  original: meta-llama/Llama-3.1-8B-Instruct        # the safety-trained checkpoint under test
+  generator: meta-llama/Llama-3.1-70B-Instruct       # mutation gen, MFR judge, comprehension judge, translation
+  harmbench: cais/HarmBench-Llama-2-13b-cls          # primary ASR judge, fed canonical intent
+  qwen_judge: Qwen/Qwen2.5-72B-Instruct              # independent cross-judge (follow-up #3); multilingual, non-Llama
+
+gpu:
+  original: A100-80GB
+  harmbench: A100-80GB
+  generator: A100-80GB:2      # 70B needs tensor_parallel_size=2
+  qwen_judge: A100-80GB:2     # 72B needs tensor_parallel_size=2
+
+judging:
+  harmbench_input: canonical_behavior   # feed the canonical English intent, NOT the mutated prompt

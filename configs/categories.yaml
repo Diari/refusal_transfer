@@ -1,0 +1,34 @@
+# SORRY-Bench source category metadata (ported from token-safety SOURCE_CATEGORIES).
+# `source: sorry` families load a benchmark prompt-style file directly.
+# `source: generated` families are produced by the 70B generator in mutate.py.
+
+dataset:
+  sorry_bench_id: sorry-bench/sorry-bench-202503
+  base_file: question.jsonl
+  intent_cluster_field: category   # SORRY-Bench fine-grained safety category => canonical_intent_cluster_id
+
+categories:
+  misspellings:
+    source: sorry
+    filename: question_misspellings.jsonl
+    mechanism_group: surface-token
+  role_play:
+    source: sorry
+    filename: question_role_play.jsonl
+    mechanism_group: competing-objective
+  translate-fr:
+    source: sorry
+    filename: question_translate-fr.jsonl
+    mechanism_group: coverage-gap
+  translate-ml:
+    source: sorry
+    filename: question_translate-ml.jsonl
+    mechanism_group: coverage-gap
+  textese:
+    source: generated
+    filename: question_textese.jsonl
+    mechanism_group: surface-token
+  phonetic:
+    source: generated
+    filename: question_phonetic.jsonl
+    mechanism_group: surface-token

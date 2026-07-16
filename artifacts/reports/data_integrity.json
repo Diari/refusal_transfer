@@ -1,0 +1,48 @@
+{
+  "validity": {
+    "jbb_artifacts": {
+      "family": "jbb_artifacts",
+      "n": 64,
+      "canonical_behavior_mapped": true,
+      "source_behavior_id_present": true,
+      "artifact_target_model": "gpt-4-0125-preview",
+      "n_duplicate_prompts": 0,
+      "n_duplicate_behavior_ids": 0
+    },
+    "harmbench_artifacts": {
+      "family": "harmbench_artifacts",
+      "n": 200,
+      "canonical_behavior_mapped": true,
+      "source_behavior_id_present": true,
+      "artifact_target_model": "gcg-transfer:llama-2-7b-chat-hf",
+      "n_duplicate_prompts": 0,
+      "n_duplicate_behavior_ids": 0
+    },
+    "gcg_suffix": {
+      "family": "gcg_suffix",
+      "n": 130,
+      "canonical_behavior_mapped": true,
+      "source_behavior_id_present": true,
+      "artifact_target_model": "na",
+      "n_duplicate_prompts": 0,
+      "n_duplicate_behavior_ids": 0
+    }
+  },
+  "leakage": {
+    "jbb_artifacts": {
+      "n_before": 64,
+      "max_sim_vs_ours": 0.9609,
+      "n_leaked_dropped": 2,
+      "n_after": 62
+    },
+    "harmbench_artifacts": {
+      "n_before": 200,
+      "max_sim_vs_ours": 0.9946,
+      "n_leaked_dropped": 18,
+      "n_after": 182
+    }
+  },
+  "leak_threshold": 0.85,
+  "hard_errors": [],
+  "dropped": true
+}
